@@ -1,0 +1,28 @@
+.glass {
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.careers-title {
+  font-size: 2rem;
+  letter-spacing: 0.5px;
+}
+
+.careers-subtitle {
+  font-size: 1.1rem;
+}
+
+.career-card {
+  transition: all 0.3s ease;
+}
+
+.career-card:hover {
+  box-shadow: 0 10px 30px rgba(33, 150, 243, 0.2);
+  transform: translateY(-4px);
+}
+
+.modal-content {
+  border-radius: 20px !important;
+}

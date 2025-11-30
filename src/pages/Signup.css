@@ -1,0 +1,24 @@
+.signup-container {
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 2rem;
+  border-radius: 12px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border: 1px solid rgba(255,255,255,0.03);
+  box-shadow: 0 8px 24px rgba(2,6,23,0.6);
+  color: var(--text);
+}
+
+.signup-container h2 {
+  color: var(--text);
+  margin-bottom: 0.75rem;
+}
+
+.signup-btn {
+  background: linear-gradient(90deg, var(--accent), var(--accent-600));
+  border: none;
+  width: 100%;
+  color: #fff;
+}
+
+.signup-btn:hover { transform: translateY(-2px); }

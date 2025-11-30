@@ -1,0 +1,47 @@
+.dashboard-welcome {
+  color: #ffffff !important;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 0 6px 30px rgba(0,0,0,0.55);
+}
+
+.dashboard-subtitle {
+  color: #e6eef8 !important;
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+  opacity: 0.95;
+}
+
+.dashboard-card {
+  background: linear-gradient(135deg, 
+    rgba(96,165,250,0.06) 0%, 
+    rgba(147,197,253,0.03) 100%
+  );
+  border: 1px solid rgba(255,255,255,0.06);
+  backdrop-filter: blur(8px);
+}
+
+.dashboard-card h5 {
+  color: #ffffff !important;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.dashboard-card p {
+  color: #e6eef8 !important;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.dashboard-card strong {
+  color: #93c5fd;
+  font-weight: 600;
+}
+
+/* Ensure the quick links line is visible even when .text-muted has !important */
+.dashboard-quicklinks {
+  color: #ffffff !important;
+}

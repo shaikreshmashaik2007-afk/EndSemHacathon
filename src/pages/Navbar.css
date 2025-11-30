@@ -1,0 +1,9 @@
+.navbar {
+  /* base navbar styles are provided in App.css; keep spacing tweaks here */
+  padding: 0.6rem 1rem;
+}
+
+.navbar-brand { font-weight: 700; color: var(--accent) !important; }
+
+.nav-link { color: var(--muted) !important; font-weight: 500; margin-right: 12px; }
+.nav-link:hover { color: var(--text) !important; }

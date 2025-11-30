@@ -1,0 +1,18 @@
+.admin-panel {
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  padding: 1.25rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 22px rgba(2,6,23,0.45);
+  border: 1px solid rgba(255,255,255,0.03);
+  color: var(--text);
+}
+
+.admin-panel h3 { color: var(--text); margin-bottom: .75rem; }
+
+.admin-btn {
+  background: linear-gradient(90deg, var(--accent), var(--accent-600));
+  color: white;
+  border: none;
+}
+
+.admin-btn:hover { transform: translateY(-2px); }

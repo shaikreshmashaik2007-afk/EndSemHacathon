@@ -1,0 +1,40 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="growthBright" x1="130" y1="350" x2="280" y2="130" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#005bea"/> <stop offset="1" stop-color="#00c6fb"/> </linearGradient>
+
+        <linearGradient id="lensMetallic" x1="220" y1="100" x2="420" y2="300" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#5a7ebb"/> <stop offset="1" stop-color="#1e3c72"/> </linearGradient>
+
+        <linearGradient id="ringDeep" x1="0" y1="0" x2="500" y2="500" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2C3E50"/> <stop offset="1" stop-color="#4CA1AF"/> </linearGradient>
+
+        <filter id="softDropShadow" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur in="SourceAlpha" stdDeviation="4"/> <feOffset dx="3" dy="4" result="offsetblur"/> <feFlood flood-color="#000000" flood-opacity="0.2"/> <feComposite in2="offsetblur" operator="in"/> <feMerge>
+                <feMergeNode/> <feMergeNode in="SourceGraphic"/> </feMerge>
+        </filter>
+    </defs>
+
+    <circle cx="250" cy="250" r="235" stroke="url(#ringDeep)" stroke-width="16"/>
+
+    <g filter="url(#softDropShadow)">
+        <g fill="url(#growthBright)">
+            <rect x="140" y="250" width="35" height="100" rx="5"/>
+            <rect x="195" y="200" width="35" height="150" rx="5"/>
+            <rect x="250" y="150" width="35" height="200" rx="5"/>
+        </g>
+
+        <path d="M140 230 L 268 142" stroke="url(#growthBright)" stroke-width="12" stroke-linecap="round"/>
+        <path d="M268 142 L 233 147 L 263 177 Z" fill="url(#growthBright)"/>
+    </g>
+
+    <g filter="url(#softDropShadow)">
+        <circle cx="320" cy="200" r="92" fill="#E0F7FF" opacity="0.35"/>
+        
+        <circle cx="320" cy="200" r="92" stroke="url(#lensMetallic)" stroke-width="15"/>
+        
+        <path d="M388 268 L 442 322" stroke="#1e3c72" stroke-width="18" stroke-linecap="round"/>
+        
+        <path d="M275 170 C 290 145, 315 130, 355 140" stroke="white" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+    </g>
+</svg>

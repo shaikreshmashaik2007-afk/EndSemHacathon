@@ -1,0 +1,12 @@
+.result-card {
+  background: rgba(255,255,255,0.02);
+  border: 1px solid rgba(255,255,255,0.03);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(2,6,23,0.45);
+  padding: 1rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.result-card:hover { transform: translateY(-6px); }
+
+.result-card h4 { color: var(--text); margin-bottom: .5rem; }
